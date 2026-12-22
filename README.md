@@ -23,6 +23,14 @@
 
 <br />
 
+🌐 **Live version →** [spenthours.lovable.app](https://spenthours.lovable.app/)
+
+<br />
+
+![SpentHours start page](docs/images/spenthours.png)
+
+<br />
+
 </div>
 
 ---
